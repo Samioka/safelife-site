@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личный кабинет | SafeLife Insurance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="cabinet-page">
+  <header class="header">
+    <div class="container header__container">
+      <div class="logo">SafeLife Insurance</div>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="apply.html">Онлайн-заявка</a>
+        <a href="cabinet.html">Кабинет</a>
+        <a href="#" id="logoutLink">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="cabinet-top">
+        <div>
+          <h1 class="cabinet-title">Личный кабинет клиента</h1>
+          <p>Здравствуйте, <strong id="clientName">Клиент</strong>!</p>
+        </div>
+        <button class="btn" id="logoutButton">Выйти</button>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="dashboard-card">
+          <h3>Профиль клиента</h3>
+          <p><strong>ФИО:</strong> <span id="profileName"></span></p>
+          <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+          <p><strong>Телефон:</strong> <span id="profilePhone"></span></p>
+          <p><strong>Дата рождения:</strong> <span id="profileBirthDate"></span></p>
+          <p><strong>Адрес:</strong> <span id="profileAddress"></span></p>
+          <p><strong>Номер договора:</strong> <span id="profileContract"></span></p>
+        </div>
+
+        <div class="dashboard-card">
+          <h3>Действующие полисы</h3>
+          <div id="policiesList"></div>
+        </div>
+
+        <div class="dashboard-card">
+          <h3>Ближайший платёж</h3>
+          <p id="nextPayment"></p>
+          <p>Статус: <span class="status-active">Активен</span></p>
+        </div>
+
+        <div class="dashboard-card">
+          <h3>Онлайн-заявка</h3>
+          <p>Оформите новую заявку на страхование через электронную форму.</p>
+          <a href="apply.html" class="btn">Подать заявку</a>
+        </div>
+
+        <div class="dashboard-card">
+          <h3>Мои заявки</h3>
+          <div id="clientApplicationsList"></div>
+        </div>
+
+        <div class="dashboard-card">
+          <h3>Мои обращения</h3>
+          <div id="requestsList"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

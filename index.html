@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeLife Insurance - Страховая компания</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <div class="logo">SafeLife Insurance</div>
+      <nav class="nav">
+        <a href="#home">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">О компании</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#contact">Контакты</a>
+        <a href="login.html">Личный кабинет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero__content">
+        <div>
+          <h1>Надёжная страховая защита для вас и вашей семьи</h1>
+          <p>
+            Мы предлагаем современные страховые программы для автомобилей,
+            имущества, здоровья и путешествий.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn">Рассчитать стоимость</a>
+            <a href="login.html" class="btn btn--secondary">Войти в кабинет</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section-title">Наши услуги</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Автострахование</h3>
+            <p>
+              Оформление страхования автомобиля с надёжной защитой от рисков,
+              ДТП и ущерба.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Страхование имущества</h3>
+            <p>
+              Защита квартиры, дома и другого имущества от пожара, затопления
+              и иных непредвиденных ситуаций.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Медицинское страхование</h3>
+            <p>
+              Программы добровольного медицинского страхования для физических
+              лиц и корпоративных клиентов.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Туристическое страхование</h3>
+            <p>
+              Страховая поддержка во время поездок по стране и за рубежом.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section section--light" id="about">
+      <div class="container">
+        <h2 class="section-title">О компании</h2>
+        <p class="about-text">
+          SafeLife Insurance — учебный проект сайта страховой компании,
+          разработанный для дипломной работы. Компания ориентирована на
+          предоставление качественных страховых услуг, прозрачных условий
+          сотрудничества и быстрого обслуживания клиентов.
+        </p>
+        <p class="about-text">
+          Наша цель — обеспечить финансовую защиту клиентов и создать удобный
+          цифровой сервис для оформления страховых продуктов.
+        </p>
+      </div>
+    </section>
+
+    <section class="calculator section" id="calculator">
+      <div class="container">
+        <h2 class="section-title">Калькулятор страхования</h2>
+        <div class="calculator-box">
+          <form id="insuranceForm" class="form">
+            <label for="insuranceType">Вид страхования</label>
+            <select id="insuranceType" required>
+              <option value="">Выберите вид страхования</option>
+              <option value="auto">Автострахование</option>
+              <option value="property">Страхование имущества</option>
+              <option value="health">Медицинское страхование</option>
+              <option value="travel">Туристическое страхование</option>
+            </select>
+
+            <label for="insuranceAmount">Страховая сумма (руб.)</label>
+            <input
+              type="number"
+              id="insuranceAmount"
+              placeholder="Например: 500000"
+              required
+            />
+
+            <label for="insurancePeriod">Срок страхования (в месяцах)</label>
+            <input
+              type="number"
+              id="insurancePeriod"
+              placeholder="Например: 12"
+              required
+            />
+
+            <button type="submit" class="btn">Рассчитать</button>
+          </form>
+
+          <div class="result" id="result">
+            Стоимость страхового полиса появится здесь.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section section--light" id="contact">
+      <div class="container">
+        <h2 class="section-title">Связаться с нами</h2>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="name" placeholder="Ваше имя" required />
+          <input type="email" id="email" placeholder="Ваш email" required />
+          <textarea
+            id="message"
+            rows="5"
+            placeholder="Ваше сообщение"
+            required
+          ></textarea>
+          <button type="submit" class="btn">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 SafeLife Insurance. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

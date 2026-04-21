@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Авторизация | SafeLife Insurance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+  <header class="header">
+    <div class="container header__container">
+      <div class="logo">SafeLife Insurance</div>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#about">О компании</a>
+        <a href="register.html">Регистрация</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section auth-section">
+    <div class="container">
+      <div class="auth-box">
+        <h2 class="section-title">Вход в личный кабинет</h2>
+
+        <p class="auth-hint">
+          Тестовый вход для дипломной версии:<br /><br />
+          <strong>Клиент:</strong><br />
+          Email: client@safelife.ru<br />
+          Пароль: 12345<br /><br />
+
+          <strong>Администратор:</strong><br />
+          Email: admin@safelife.ru<br />
+          Пароль: admin12345
+        </p>
+
+        <form id="loginForm" class="form">
+          <label for="loginEmail">Email</label>
+          <input
+            type="email"
+            id="loginEmail"
+            placeholder="Введите email"
+            required
+          />
+
+          <label for="loginPassword">Пароль</label>
+          <input
+            type="password"
+            id="loginPassword"
+            placeholder="Введите пароль"
+            required
+          />
+
+          <button type="submit" class="btn">Войти</button>
+          <p id="loginMessage" class="form-message"></p>
+
+          <div class="auth-links">
+            <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

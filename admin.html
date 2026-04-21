@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Панель администратора | SafeLife Insurance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="admin-page">
+  <header class="header">
+    <div class="container header__container">
+      <div class="logo">SafeLife Insurance</div>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="admin.html">Панель администратора</a>
+        <a href="#" id="logoutLink">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="admin-panel">
+        <div class="admin-top">
+          <div>
+            <h1 class="cabinet-title">Панель администратора</h1>
+            <p>Здравствуйте, <strong id="adminName">Администратор</strong>!</p>
+          </div>
+          <button class="btn" id="logoutButton">Выйти</button>
+        </div>
+
+        <div class="admin-stats">
+          <div class="stat-card">
+            Всего заявок
+            <span id="totalApplications">0</span>
+          </div>
+          <div class="stat-card">
+            Новые
+            <span id="newApplications">0</span>
+          </div>
+          <div class="stat-card">
+            На рассмотрении
+            <span id="reviewApplications">0</span>
+          </div>
+          <div class="stat-card">
+            Одобрено
+            <span id="approvedApplications">0</span>
+          </div>
+          <div class="stat-card">
+            Отклонено
+            <span id="rejectedApplications">0</span>
+          </div>
+        </div>
+
+        <div class="admin-toolbar">
+          <div class="form-group">
+            <label for="statusFilter">Фильтр по статусу</label>
+            <select id="statusFilter" onchange="renderAdminApplications()">
+              <option value="all">Все заявки</option>
+              <option value="Новая">Новая</option>
+              <option value="На рассмотрении">На рассмотрении</option>
+              <option value="Одобрена">Одобрена</option>
+              <option value="Отклонена">Отклонена</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="adminMessage" class="form-message"></p>
+
+        <div id="adminApplicationsList"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

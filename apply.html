@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Онлайн-заявка | SafeLife Insurance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="application-page">
+  <header class="header">
+    <div class="container header__container">
+      <div class="logo">SafeLife Insurance</div>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="cabinet.html">Кабинет</a>
+        <a href="apply.html">Онлайн-заявка</a>
+        <a href="#" id="logoutLink">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="application-box">
+        <h2 class="section-title">Онлайн-заявка на страхование</h2>
+
+        <div class="client-info-card">
+          <p><strong>Клиент:</strong> <span id="applicationClientName"></span></p>
+          <p><strong>Email:</strong> <span id="applicationClientEmail"></span></p>
+        </div>
+
+        <form id="applicationForm" class="form form-grid">
+          <div class="form-group">
+            <label for="insuranceType">Вид страхования</label>
+            <select id="insuranceType" required>
+              <option value="">Выберите вид страхования</option>
+              <option value="Автострахование">Автострахование</option>
+              <option value="Страхование имущества">Страхование имущества</option>
+              <option value="Медицинское страхование">Медицинское страхование</option>
+              <option value="Туристическое страхование">Туристическое страхование</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="insuredObject">Объект страхования</label>
+            <input
+              type="text"
+              id="insuredObject"
+              placeholder="Например: автомобиль Toyota Camry"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="insuranceAmount">Страховая сумма (руб.)</label>
+            <input
+              type="number"
+              id="insuranceAmount"
+              placeholder="Например: 500000"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="insurancePeriod">Срок страхования (в месяцах)</label>
+            <input
+              type="number"
+              id="insurancePeriod"
+              placeholder="Например: 12"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="applicationStartDate">Дата начала действия</label>
+            <input type="date" id="applicationStartDate" required />
+          </div>
+
+          <div class="form-group">
+            <label for="applicationPhone">Контактный телефон</label>
+            <input
+              type="text"
+              id="applicationPhone"
+              placeholder="+7 (900) 000-00-00"
+              required
+            />
+          </div>
+
+          <div class="form-group full-width">
+            <label for="applicationComment">Комментарий</label>
+            <textarea
+              id="applicationComment"
+              rows="5"
+              placeholder="Дополнительная информация по заявке"
+            ></textarea>
+          </div>
+
+          <div class="full-width">
+            <button type="submit" class="btn">Отправить заявку</button>
+            <p id="applicationMessage" class="form-message"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>
